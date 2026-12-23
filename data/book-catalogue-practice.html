@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Practice Bookshop Catalogue | EdVyro scraping practice page</title>
+  <style>body{font:16px/1.5 system-ui,sans-serif;margin:0;background:#f7f8fb;color:#1d2433}header,main{width:min(1000px,calc(100% - 32px));margin:auto}header{padding:32px 0 8px}.notice{background:#fff7e0;border:1px solid #f0d58a;padding:12px 16px;border-radius:10px}main{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px;padding:16px 0 48px}.book{background:#fff;border:1px solid #e2e6ef;border-radius:12px;padding:14px}.book h3{font-size:1.05rem;margin:0 0 4px}.book p{margin:2px 0}.price{font-weight:700}.out-of-stock{color:#b42318}.in-stock{color:#067647}</style>
+</head>
+<body>
+  <header>
+    <h1>Practice Bookshop Catalogue</h1>
+    <p class="notice">This page is a fictional catalogue made by EdVyro for web-scraping practice in the Python Development internship. The books, authors and prices are invented. Scrape this page, not real shops, unless their terms and robots.txt allow it.</p>
+  </header>
+  <main id="catalogue">
+    <article class="book" data-id="BK001">
+      <h3 class="title"><a href="#BK001">The Silent River</a></h3>
+      <p class="author">by O. Fernandes</p>
+      <p class="category">Science</p>
+      <p class="price">₹849</p>
+      <p class="rating star-rating three" aria-label="3 out of 5">★★★☆☆</p>
+      <p class="availability in-stock">In stock</p>
+      <p class="pages">390 pages</p>
+    </article>
+    <article class="book" data-id="BK002">
+      <h3 class="title"><a href="#BK002">The Paper Compass</a></h3>
+      <p class="author">by F. Rao</p>
+      <p class="category">Science</p>
+      <p class="price">₹699</p>
+      <p class="rating star-rating four" aria-label="4 out of 5">★★★★☆</p>
+      <p class="availability out-of-stock">Out of stock</p>
+      <p class="pages">340 pages</p>
+    </article>
+    <article class="book" data-id="BK003">
+      <h3 class="title"><a href="#BK003">The Bright Compass</a></h3>
+      <p class="author">by M. Mehra</p>
+      <p class="category">History</p>
+      <p class="price">₹549</p>
+      <p class="rating star-rating two" aria-label="2 out of 5">★★☆☆☆</p>
+      <p class="availability in-stock">In stock</p>
+      <p class="pages">260 pages</p>
+    </article>
+    <article class="book" data-id="BK004">
+      <h3 class="title"><a href="#BK004">The Distant Orchard</a></h3>
+      <p class="author">by C. Bose</p>
+      <p class="category">History</p>
+      <p class="price">₹699</p>
+      <p class="rating star-rating five" aria-label="5 out of 5">★★★★★</p>
+      <p class="availability in-stock">In stock</p>
+      
+    </article>
+    <article class="book" data-id="BK005">
+      <h3 class="title"><a href="#BK005">The Midnight Orchard</a></h3>
+      <p class="author">by Z. Iyer</p>
+      <p class="category">Self-help</p>
+      <p class="price">₹249</p>
+      <p class="rating star-rating five" aria-label="5 out of 5">★★★★★</p>
+      <p class="availability in-stock">In stock</p>
+      <p class="pages">460 pages</p>
+    </article>
+    <article class="book" data-id="BK006">
+      <h3 class="title"><a href="#BK006">The Paper Garden</a></h3>
+      <p class="author">by B. Gill</p>
+      <p class="category">Self-help</p>
+      <p class="price">₹249</p>
+      <p class="rating star-rating two" aria-label="2 out of 5">★★☆☆☆</p>
+      <p class="availability in-stock">In stock</p>
+      <p class="pages">490 pages</p>
+    </article>
+    <article class="book" data-id="BK007">
+      <h3 class="title"><a href="#BK007">The Golden Compass</a></h3>
+      <p class="author">by A. Kulkarni</p>
+      <p class="category">History</p>
+      <p class="price">₹299</p>
+      <p class="rating star-rating five" aria-label="5 out of 5">★★★★★</p>
+      <p class="availability in-stock">In stock</p>
+      <p class="pages">390 pages</p>
+    </article>
+    <article class="book" data-id="BK008">
+      <h3 class="title"><a href="#BK008">The Monsoon Code</a></h3>
+      <p class="author">by Q. Gill</p>
+      <p class="category">History</p>
+      <p class="price">₹199</p>
+      <p class="rating star-rating three" aria-label="3 out of 5">★★★☆☆</p>
+      <p class="availability in-stock">In stock</p>
+      <p class="pages">220 pages</p>
+    </article>
+    <article class="book" data-id="BK009">
+      <h3 class="title"><a href="#BK009">The Golden Market</a></h3>
+      <p class="author">by B. Gill</p>
+      <p class="category">History</p>
+      <p class="price">₹799</p>
+      <p class="rating star-rating five" aria-label="5 out of 5">★★★★★</p>
+      <p class="availability out-of-stock">Out of stock</p>
+      <p class="pages">420 pages</p>
+    </article>
+    <article class="book" data-id="BK010">
+      <h3 class="title"><a href="#BK010">The Last Signal</a></h3>
+      <p class="author">by V. Gill</p>
+      <p class="category">Self-help</p>
+      <p class="price">₹249</p>
+      <p class="rating star-rating three" aria-label="3 out of 5">★★★☆☆</p>
+      <p class="availability in-stock">In stock</p>
+      <p class="pages">130 pages</p>
+    </article>
+    <article class="book" data-id="BK011">
+      <h3 class="title"><a href="#BK011">The Monsoon Market</a></h3>
+      <p class="author">by A. Iyer</p>
+      <p class="category">Science</p>
+      <p class="price">₹199</p>
+      <p class="rating star-rating five" aria-label="5 out of 5">★★★★★</p>
+      <p class="availability in-stock">In stock</p>
+      
+    </article>
+    <article class="book" data-id="BK012">
+      <h3 class="title"><a href="#BK012">The Silent Compass</a></h3>
+      <p class="author">by Q. Fernandes</p>
+      <p class="category">Science</p>
+      <p class="price">₹549</p>
+      <p class="rating star-rating one" aria-label="1 out of 5">★☆☆☆☆</p>
+      <p class="availability out-of-stock">Out of stock</p>
+      <p class="pages">210 pages</p>
+    </article>
+    <article class="book" data-id="BK013">
+      <h3 class="title"><a href="#BK013">The Monsoon River</a></h3>
+      <p class="author">by Z. Kulkarni</p>
+      <p class="category">Technology</p>
+      <p class="price">₹549</p>
+      <p class="rating star-rating four" aria-label="4 out of 5">★★★★☆</p>
+      <p class="availability in-stock">In stock</p>
+      <p class="pages">430 pages</p>
+    </article>
+    <article class="book" data-id="BK014">
+      <h3 class="title"><a href="#BK014">The Little Code</a></h3>
+      <p class="author">by M. Pandey</p>
+      <p class="category">Fiction</p>
+      <p class="price">₹649</p>
+      <p class="rating star-rating one" aria-label="1 out of 5">★☆☆☆☆</p>
+      <p class="availability out-of-stock">Out of stock</p>
+      <p class="pages">230 pages</p>
+    </article>
+    <article class="book" data-id="BK015">
+      <h3 class="title"><a href="#BK015">The Midnight Garden</a></h3>
+      <p class="author">by T. Ahuja</p>
+      <p class="category">Technology</p>
+      <p class="price">₹449</p>
+      <p class="rating star-rating three" aria-label="3 out of 5">★★★☆☆</p>
+      <p class="availability in-stock">In stock</p>
+      <p class="pages">450 pages</p>
+    </article>
+    <article class="book" data-id="BK016">
+      <h3 class="title"><a href="#BK016">The Bright Garden</a></h3>
+      <p class="author">by M. Mehra</p>
+      <p class="category">Self-help</p>
+      <p class="price">₹799</p>
+      <p class="rating star-rating four" aria-label="4 out of 5">★★★★☆</p>
+      <p class="availability in-stock">In stock</p>
+      <p class="pages">470 pages</p>
+    </article>
+    <article class="book" data-id="BK017">
+      <h3 class="title"><a href="#BK017">The Monsoon Lantern</a></h3>
+      <p class="author">by Q. Nair</p>
+      <p class="category">Technology</p>
+      <p class="price">₹849</p>
+      <p class="rating star-rating five" aria-label="5 out of 5">★★★★★</p>
+      <p class="availability in-stock">In stock</p>
+      <p class="pages">370 pages</p>
+    </article>
+    <article class="book" data-id="BK018">
+      <h3 class="title"><a href="#BK018">The Little River</a></h3>
+      <p class="author">by E. Kulkarni</p>
+      <p class="category">Science</p>
+      <p class="price">₹849</p>
+      <p class="rating star-rating one" aria-label="1 out of 5">★☆☆☆☆</p>
+      <p class="availability out-of-stock">Out of stock</p>
+      
+    </article>
+    <article class="book" data-id="BK019">
+      <h3 class="title"><a href="#BK019">The Little Lantern</a></h3>
+      <p class="author">by H. Nair</p>
+      <p class="category">Technology</p>
+      <p class="price">₹549</p>
+      <p class="rating star-rating five" aria-label="5 out of 5">★★★★★</p>
+      <p class="availability out-of-stock">Out of stock</p>
+      <p class="pages">410 pages</p>
+    </article>
+    <article class="book" data-id="BK020">
+      <h3 class="title"><a href="#BK020">The Paper Signal</a></h3>
+      <p class="author">by N. Iyer</p>
+      <p class="category">Technology</p>
+      <p class="price">₹199</p>
+      <p class="rating star-rating three" aria-label="3 out of 5">★★★☆☆</p>
+      <p class="availability in-stock">In stock</p>
+      <p class="pages">390 pages</p>
+    </article>
+    <article class="book" data-id="BK021">
+      <h3 class="title"><a href="#BK021">The Distant Code</a></h3>
+      <p class="author">by G. Ahuja</p>
+      <p class="category">Science</p>
+      <p class="price">₹849</p>
+      <p class="rating star-rating three" aria-label="3 out of 5">★★★☆☆</p>
+      <p class="availability out-of-stock">Out of stock</p>
+      <p class="pages">430 pages</p>
+    </article>
+    <article class="book" data-id="BK022">
+      <h3 class="title"><a href="#BK022">The Midnight Lantern</a></h3>
+      <p class="author">by K. Rao</p>
+      <p class="category">Technology</p>
+      <p class="price">₹199</p>
+      <p class="rating star-rating four" aria-label="4 out of 5">★★★★☆</p>
+      <p class="availability in-stock">In stock</p>
+      <p class="pages">250 pages</p>
+    </article>
+    <article class="book" data-id="BK023">
+      <h3 class="title"><a href="#BK023">The Silent Signal</a></h3>
+      <p class="author">by W. Iyer</p>
+      <p class="category">History</p>
+      <p class="price">₹749</p>
+      <p class="rating star-rating five" aria-label="5 out of 5">★★★★★</p>
+      <p class="availability out-of-stock">Out of stock</p>
+      <p class="pages">340 pages</p>
+    </article>
+    <article class="book" data-id="BK024">
+      <h3 class="title"><a href="#BK024">The Midnight River</a></h3>
+      <p class="author">by R. Pandey</p>
+      <p class="category">Self-help</p>
+      <p class="price">₹699</p>
+      <p class="rating star-rating four" aria-label="4 out of 5">★★★★☆</p>
+      <p class="availability out-of-stock">Out of stock</p>
+      <p class="pages">350 pages</p>
+    </article>
+    <article class="book" data-id="BK025">
+      <h3 class="title"><a href="#BK025">The Golden River</a></h3>
+      <p class="author">by M. Fernandes</p>
+      <p class="category">Technology</p>
+      <p class="price">₹349</p>
+      <p class="rating star-rating four" aria-label="4 out of 5">★★★★☆</p>
+      <p class="availability out-of-stock">Out of stock</p>
+      
+    </article>
+    <article class="book" data-id="BK026">
+      <h3 class="title"><a href="#BK026">The Golden Garden</a></h3>
+      <p class="author">by G. Bose</p>
+      <p class="category">Self-help</p>
+      <p class="price">₹299</p>
+      <p class="rating star-rating one" aria-label="1 out of 5">★☆☆☆☆</p>
+      <p class="availability in-stock">In stock</p>
+      <p class="pages">210 pages</p>
+    </article>
+    <article class="book" data-id="BK027">
+      <h3 class="title"><a href="#BK027">The Golden Letters</a></h3>
+      <p class="author">by N. Pandey</p>
+      <p class="category">Science</p>
+      <p class="price">₹499</p>
+      <p class="rating star-rating four" aria-label="4 out of 5">★★★★☆</p>
+      <p class="availability in-stock">In stock</p>
+      <p class="pages">120 pages</p>
+    </article>
+    <article class="book" data-id="BK028">
+      <h3 class="title"><a href="#BK028">The Hidden Market</a></h3>
+      <p class="author">by B. Mehra</p>
+      <p class="category">Science</p>
+      <p class="price">₹749</p>
+      <p class="rating star-rating five" aria-label="5 out of 5">★★★★★</p>
+      <p class="availability in-stock">In stock</p>
+      <p class="pages">450 pages</p>
+    </article>
+    <article class="book" data-id="BK029">
+      <h3 class="title"><a href="#BK029">The Silent Code</a></h3>
+      <p class="author">by P. Pandey</p>
+      <p class="category">History</p>
+      <p class="price">₹449</p>
+      <p class="rating star-rating one" aria-label="1 out of 5">★☆☆☆☆</p>
+      <p class="availability out-of-stock">Out of stock</p>
+      <p class="pages">320 pages</p>
+    </article>
+    <article class="book" data-id="BK030">
+      <h3 class="title"><a href="#BK030">The Monsoon Garden</a></h3>
+      <p class="author">by W. Fernandes</p>
+      <p class="category">Science</p>
+      <p class="price">₹699</p>
+      <p class="rating star-rating three" aria-label="3 out of 5">★★★☆☆</p>
+      <p class="availability in-stock">In stock</p>
+      <p class="pages">120 pages</p>
+    </article>
+  </main>
+</body>
+</html>
